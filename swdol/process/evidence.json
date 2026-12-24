@@ -1,0 +1,63 @@
+{
+  "as_of_beijing": "2026-12-24 09:41",
+  "overall_art_acceptance": "failed_by_owner",
+  "native_client_acceptance": "not_tested",
+  "stages": [
+    {
+      "version": "V770",
+      "scope": "real closed high-slit mesh, static standing and seated",
+      "frames": [
+        1,
+        94
+      ],
+      "explicit_nonadjacent_self_and_specified_external_contacts": 0,
+      "art": "not_accepted"
+    },
+    {
+      "version": "V783/V788",
+      "scope": "precise real cut interpolation, static geometry",
+      "mesh_triangles": {
+        "inner": 34712,
+        "side": 4648,
+        "front": 5092
+      },
+      "saved_file_reopened_geometry_bad": 0,
+      "material_reopen": "failed, visible clothing material data lost"
+    },
+    {
+      "version": "V811",
+      "scope": "corrected native blue material and real 108-frame high-slit animation",
+      "frames": 108,
+      "independent_specified_bad_contacts": 0,
+      "max_saved_geometry_coordinate_error_m": 2.9802322387695312e-8,
+      "protected_core_native_faces": 256,
+      "protected_core_skin_faces_total_108": 0,
+      "right_thigh_visible_samples_right_3q_range": [
+        36,
+        62
+      ],
+      "sampled_right_thigh_faces": 170,
+      "other_thigh_visible_samples_right_3q_max": 0,
+      "art": "not_accepted"
+    },
+    {
+      "version": "V823",
+      "scope": "true longer train with high slit",
+      "frames": 108,
+      "independent_new_train_specified_bad_contacts": 0,
+      "max_saved_geometry_coordinate_error_m": 2.9802322387695312e-8,
+      "max_train_extension_mm": 440.4543109109049,
+      "exact_native_coverage_frames": 108,
+      "protected_core_skin_faces_total_108": 0,
+      "art": "not_accepted"
+    },
+    {
+      "version": "V833",
+      "scope": "vertical front drape candidate, genuine 108-frame underlying actual front geometry validated before merge",
+      "saved_full_candidate": true,
+      "independent_saved_candidate_check": "pending",
+      "art": "not_accepted"
+    }
+  ],
+  "note": "Stage-specific collision verification is not visual approval or native SWDOL client acceptance. Intended garment-strap joins excluded explicitly. Source floor minimum not asserted zero."
+}
